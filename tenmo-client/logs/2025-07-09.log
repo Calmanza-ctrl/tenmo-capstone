@@ -1,0 +1,1 @@
+2025-07-09T15:05:40.6772441 401 Unauthorized: "{"timestamp":"2025-07-09T20:05:40.542+00:00","status":401,"error":"Unauthorized","message":"Bad credentials","path":"/login"}"
